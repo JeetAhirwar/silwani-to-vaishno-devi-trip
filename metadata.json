@@ -1,0 +1,8 @@
+{
+  "name": "Silwani–Katra Yatra",
+  "description": "7 logo ki Maruti Ertiga ke liye Silwani se Vaishno Devi (1,406 km shortest route) aur wapsi sightseeing circuit ka complete Hinglish road map, famous food, stay aur budget guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
